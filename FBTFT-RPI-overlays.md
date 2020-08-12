@@ -28,3 +28,4 @@ If you have made an overlay and want to share it, add a link here. [GitHub Gist]
 - Adafruit 13m: https://github.com/kenrestivo/linux/blob/3d61a22b05cbf7ac2f6b620dcd45c2fb49fb9442/arch/arm/boot/dts/overlays/adafruit13m-overlay.dts
 - Sainsmart 3.2": https://github.com/Flugtiger/sainsmart32-dtoverlay
 - [Media Center HAT](https://pisupp.ly/media-center-hat) by [Pi Suppply](https://www.pi-supply.com) - 2.83" LCD with extras: https://github.com/raspberrypi/linux/blob/rpi-4.9.y/arch/arm/boot/dts/overlays/media-center-overlay.dts
+- Adafruit / SainSmart / ST7735R 1.8": https://gist.github.com/F1zye/81afbc541d6481b1bf988a2dc592a5bd
