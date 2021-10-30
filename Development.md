@@ -4,9 +4,6 @@ The fbdev maintainer won't accept any new fbdev drivers: [No more new fbdev driv
 Greg Kroah-Hartman has stated that he will keep fbtft in staging [until a matching DRM driver is present in the tree](https://lists.freedesktop.org/archives/dri-devel/2016-November/124764.html).
 Patches are still accepted.
 
-There is now a base in place for converting fbtft to drm: [drivers/gpu/drm/tinydrm](https://github.com/torvalds/linux/tree/master/drivers/gpu/drm/tinydrm)  
-Wiki: https://github.com/notro/tinydrm/wiki
-
 --------------------------------
 
 The FBTFT drivers are now in the Linux kernel: [drivers/staging/fbtft](https://github.com/torvalds/linux/tree/master/drivers/staging/fbtft).  
