@@ -12,16 +12,37 @@ dtoverlay=foo
 Then reboot to load the overlay.
 
 **Refs:**
-- Official Raspberry Pi docs: [Device Trees, Overlays and Parameters](https://github.com/raspberrypi/documentation/blob/master/configuration/device-tree.md)
-- Info about all official overlays: /boot/overlays/README
-- DT overlay source: [arch/arm/boot/dts/overlays](https://github.com/raspberrypi/linux/tree/rpi-4.19.y/arch/arm/boot/dts/overlays) (this is for 4.19, make sure to pick the right version)
-- This is from my earlier work on DT, and can be used as a source for info on displays that don't have an overlay yet: https://github.com/notro/fbtft/blob/master/dts/rpi.dts
+- Official Raspberry Pi docs: [Device Trees, Overlays and Parameters](https://www.raspberrypi.com/documentation/computers/configuration.html#device-tree-overlays)
 
 
 ## Overlays
 
+Overlays available in the Raspberry Pi kernel (links point to 5.10, make sure to pick the current version).
+
+- [pitft28-capacitive-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/pitft28-capacitive-overlay.dts)
+- [mz61581-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/mz61581-overlay.dts)
+- [hy28b-2017-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/hy28b-2017-overlay.dts)
+- [hy28a-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/hy28a-overlay.dts)
+- [ssd1331-spi-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/ssd1331-spi-overlay.dts)
+- [sh1106-spi-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/sh1106-spi-overlay.dts)
+- [tinylcd35-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/tinylcd35-overlay.dts)
+- [ssd1351-spi-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/ssd1351-spi-overlay.dts)
+- [media-center-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/media-center-overlay.dts)
+- [adafruit18-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/adafruit18-overlay.dts)
+- [ssd1306-spi-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/ssd1306-spi-overlay.dts)
+- [pitft28-resistive-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/pitft28-resistive-overlay.dts)
+- [rpi-display-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/rpi-display-overlay.dts)
+- [minipitft13-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/minipitft13-overlay.dts)
+- [sainsmart18-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/sainsmart18-overlay.dts)
+- [pitft35-resistive-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/pitft35-resistive-overlay.dts)
+- [hy28b-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/hy28b-overlay.dts)
+- [piscreen2r-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/piscreen2r-overlay.dts)
+- [pitft22-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/pitft22-overlay.dts)
+- [piscreen-overlay.dts](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/piscreen-overlay.dts)
+
 If you have made an overlay and want to share it, add a link here. [GitHub Gist](https://gist.github.com) can be used to store the overlay.
 
+- https://github.com/notro/fbtft/blob/master/dts/rpi.dts
 - JBTEK 3.5" LCD: https://github.com/acidjazz/jbtekoverlay
 - Waveshare 3.2"/3.5": https://github.com/swkim01/waveshare-dtoverlays
 - Elecfreaks 2.2" LCD: https://github.com/philenotfound/rpi_elecfreaks_22_tft_dt_overlay
