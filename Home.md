@@ -2,6 +2,7 @@ Linux Framebuffer drivers for small TFT LCD display modules.
 
 [![Video: Raspberry Pi boots with Adafruit 2.2" LCD display](http://www.adafruit.com/images/ID797.jpg)](http://www.youtube.com/watch?feature=player_embedded&v=0vfDifIU7gw)
 
+* [Device Tree](wiki/Device-Tree)
 * [Development](wiki/Development)
 * [FBTFT on Raspian](wiki/FBTFT-on-Raspian)
 * [Supported LCD modules](wiki/LCD-Modules)
@@ -24,7 +25,7 @@ fbtft_device and flexfb are gone in 5.4
 
 * flexfb was removed because it will never be ported to the DRM graphics subsystem due to its nature. The ```init=``` DT property is not accepted.
 
-* fbtft will now only work with Device Tree due to the above mentioned disruptive gpio rework.
+* fbtft will now only work with Device Tree due to the above mentioned disruptive gpio rework. See the [Device-Tree](https://github.com/notro/fbtft/wiki/Device-Tree) page.
 
 * fbtft is currently listed as orphaned in MAINTANERS so it doesn't have someone looking after it, at least officially.
 
