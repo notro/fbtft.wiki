@@ -12,7 +12,7 @@ dtoverlay=foo
 Then reboot to load the overlay.
 
 **Refs:**
-- Official Raspberry Pi docs: [Device Trees, Overlays and Parameters](https://www.raspberrypi.com/documentation/computers/configuration.html#device-tree-overlays)
+- Official Raspberry Pi docs: [Device Trees, Overlays and Parameters](https://www.raspberrypi.com/documentation/computers/configuration.html#device-trees-overlays-and-parameters)
 
 
 ## Overlays
