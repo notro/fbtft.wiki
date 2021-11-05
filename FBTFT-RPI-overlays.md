@@ -9,7 +9,7 @@ So to override the controller config one needs to create an overlay.
 
 Many of the fbtft drivers are for MIPI DBI compatible controllers (uses [MIPI_DCS_SET_COLUMN_ADDRESS](https://elixir.bootlin.com/linux/latest/C/ident/MIPI_DCS_SET_COLUMN_ADDRESS)) and are interchangeable between such controllers. It's the init sequence that makes it work with a particular display.
 
-There are 2 problems that can arise when overriding init, they are the 2 functions that runs after init() and change the config if they are present in the driver: set_var() and set_gamma().
+There are 2 problems that can arise when overriding init, they are the 2 functions that runs after init() and change the config if they are present in the driver: [set_var()](https://elixir.bootlin.com/linux/latest/A/ident/set_var) and [set_gamma()](https://elixir.bootlin.com/linux/latest/A/ident/set_gamma).
 
 Looking at the fbtft MIPI DBI drivers, all of them have set_var(), so there's no avoiding that function call. Some drivers ignore illegal values, so using such a value makes set_var() a no-op (scanning through the fbdev subsystem it looks like using an illegal value should have no ill consequences, at least fbcon and Xorg are working).
 
