@@ -1,7 +1,7 @@
 Now that fbtft_device is gone Device Tree overlays is the way to use fbtft displays.
 
 There is an [fbtft](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/fbtft-overlay.dts) overlay that covers most of the functionality that fbtft_device had. See the fbtft section in the [overlays/README](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/README) for information.  
-(the fbtft overlay was [added](https://github.com/raspberrypi/linux/pull/4677) Nov 2021 so it can take a while before it shows up in the distros, in the meantime it's avalable here: [fbtft.dtbo](https://github.com/raspberrypi/firmware/raw/master/boot/overlays/fbtft.dtbo))
+(the fbtft overlay was [added](https://github.com/raspberrypi/linux/pull/4677) Nov 2021 so it can take a while before it shows up in the distros, in the meantime it's available here: [fbtft.dtbo](https://github.com/raspberrypi/firmware/raw/master/boot/overlays/fbtft.dtbo))
 
 One thing that the fbtft overlay does not support is overriding the driver initialization sequence using the DT property *init*.
 So to override the controller config one needs to create an overlay.
