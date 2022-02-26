@@ -12,18 +12,20 @@ Development in this github repo has ceased and moved to the [staging tree](https
 [MAINTAINERS](https://github.com/torvalds/linux/blob/master/MAINTAINERS) entry:
 ```
 FBTFT Framebuffer drivers
-M:	Thomas Petazzoni <thomas.petazzoni@free-electrons.com>
-S:	Maintained
+L:	dri-devel@lists.freedesktop.org
+L:	linux-fbdev@vger.kernel.org
+S:	Orphan
 F:	drivers/staging/fbtft/
 ```
 
 [Select the recipients for your patch](https://www.kernel.org/doc/Documentation/SubmittingPatches):
 ```
 $ ./scripts/get_maintainer.pl --file drivers/staging/fbtft/
-Thomas Petazzoni <thomas.petazzoni@free-electrons.com> (maintainer:FBTFT Framebuffer...)
 Greg Kroah-Hartman <gregkh@linuxfoundation.org> (supporter:STAGING SUBSYSTEM)
-devel@driverdev.osuosl.org (open list:STAGING SUBSYSTEM)
-linux-kernel@vger.kernel.org (open list)
+dri-devel@lists.freedesktop.org (open list:FBTFT Framebuffer drivers)
+linux-fbdev@vger.kernel.org (open list:FBTFT Framebuffer drivers)
+linux-staging@lists.linux.dev (open list:STAGING SUBSYSTEM)
+<...>
 ```
 
 
