@@ -2,6 +2,11 @@ Linux Framebuffer drivers for small TFT LCD display modules.
 
 [![Video: Raspberry Pi boots with Adafruit 2.2" LCD display](http://www.adafruit.com/images/ID797.jpg)](http://www.youtube.com/watch?feature=player_embedded&v=0vfDifIU7gw)
 
+DRM drivers
+-----------
+
+There are now several DRM drivers for SPI panels including a generic driver for MIPI DBI compatible controllers. See [DRM drivers](https://github.com/notro/fbtft/wiki/DRM-drivers)
+
 fbtft_device and flexfb are gone in 5.4
 ---------------------------------------
 
