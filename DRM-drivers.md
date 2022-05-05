@@ -1,6 +1,3 @@
-DRM drivers
------------
-
 fbtft drivers use the now obsolete graphic subsystem [fbdev](https://en.wikipedia.org/wiki/Linux_framebuffer). New display drivers use [DRM](https://en.wikipedia.org/wiki/Direct_Rendering_Manager).
 
 This is a list of SPI panels that have a DRM driver:
