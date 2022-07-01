@@ -19,6 +19,6 @@ This is a list of SPI panels that have a DRM driver:
 
 The [panel-mipi-dbi](https://github.com/notro/panel-mipi-dbi/wiki) driver is a generic driver that works with all displays that have a MIPI DBI compatible controller and use the SPI interface.
 
-One big advantage with the DRM drivers is that the display can run at a higher SPI speed by running pixel data at spi-max-frequency and init commands at <=10MHz. This makes it possible to push the envelope without messing up the controller configuration due to command transmission errors.
+One big advantage with the DRM drivers is that the display can run at a higher SPI speed by running pixel data at spi-max-frequency and init commands at <=10MHz. This makes it possible to push the envelope without the risk of messing up the controller configuration due to command transmission errors.
 
 FBTFT-DRM comparison: https://github.com/notro/panel-mipi-dbi/wiki/fbtft
