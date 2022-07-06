@@ -178,3 +178,4 @@ If you have made an overlay and want to share it, add a link here. [GitHub Gist]
 - Sainsmart 3.2": https://github.com/Flugtiger/sainsmart32-dtoverlay
 - [Media Center HAT](https://pisupp.ly/media-center-hat) by [Pi Suppply](https://www.pi-supply.com) - 2.83" LCD with extras: https://github.com/raspberrypi/linux/blob/rpi-4.9.y/arch/arm/boot/dts/overlays/media-center-overlay.dts
 - Adafruit / SainSmart / ST7735R 1.8": https://gist.github.com/F1zye/81afbc541d6481b1bf988a2dc592a5bd
+- Galaxycore GC9A01 single chip LCD driver based displays (like [waveshare 1.28"](https://www.waveshare.com/wiki/1.28inch_LCD_Module)): https://github.com/juliannojungle/gc9a01-overlay
