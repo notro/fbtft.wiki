@@ -180,3 +180,4 @@ If you have made an overlay and want to share it, add a link here. [GitHub Gist]
 - Adafruit / SainSmart / ST7735R 1.8": https://gist.github.com/F1zye/81afbc541d6481b1bf988a2dc592a5bd
 - Galaxycore GC9A01 single chip LCD driver based displays (like [waveshare 1.28"](https://www.waveshare.com/wiki/1.28inch_LCD_Module)): https://github.com/juliannojungle/gc9a01-overlay
 - generic st7789 based 1.3" 240x240 (like [waveshare 1.3"](https://www.adafruit.com/product/4313)): https://github.com/jeremypv/ST7789/blob/main/st7789.dts
+- 280x240 1.69" TFT (st7789v-based) from buydisplay.com: https://gitlab.com/rpijmp/tftdts/-/blob/master/fbtft.dts 
