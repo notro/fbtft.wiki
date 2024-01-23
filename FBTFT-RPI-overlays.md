@@ -1,12 +1,11 @@
 Now that fbtft_device is gone Device Tree overlays is the way to use fbtft displays.
 
-There is an [fbtft](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/fbtft-overlay.dts) overlay that covers most of the functionality that fbtft_device had. See the fbtft section in the [overlays/README](https://github.com/raspberrypi/linux/blob/rpi-5.10.y/arch/arm/boot/dts/overlays/README) for information.  
-(the fbtft overlay was [added](https://github.com/raspberrypi/linux/pull/4677) Nov 2021 so it can take a while before it shows up in the distros, in the meantime it's available here: [fbtft.dtbo](https://github.com/raspberrypi/firmware/raw/master/boot/overlays/fbtft.dtbo))
+There is an [fbtft](https://github.com/raspberrypi/linux/blob/rpi-6.1.y/arch/arm/boot/dts/overlays/fbtft-overlay.dts) overlay that covers most of the functionality that fbtft_device had. See the fbtft section in the [overlays/README](https://github.com/raspberrypi/linux/blob/rpi-6.1.y/arch/arm/boot/dts/overlays/README) for information.  
 
 One thing that the fbtft overlay does not support is overriding the driver initialization sequence using the DT property *init*.
 So to override the controller config one needs to create an overlay.
 
-Many of the fbtft drivers are for MIPI DBI compatible controllers (uses [MIPI_DCS_SET_COLUMN_ADDRESS](https://elixir.bootlin.com/linux/latest/C/ident/MIPI_DCS_SET_COLUMN_ADDRESS)) and are interchangeable between such controllers. It's the init sequence that makes it work with a particular display.
+Many of the fbtft drivers are for MIPI DBI compatible controllers (uses [MIPI_DCS_SET_COLUMN_ADDRESS](https://elixir.bootlin.com/linux/latest/C/ident/MIPI_DCS_SET_COLUMN_ADDRESS)) and are interchangeable between such controllers. It's the init sequence that makes it work with a particular display (you might want to consider [panel-mipi-dbi](https://github.com/notro/panel-mipi-dbi/wiki) for this use case).
 
 There are 2 problems that can arise when overriding init, they are the 2 functions that runs after init() and change the config if they are present in the driver: [set_var()](https://elixir.bootlin.com/linux/latest/A/ident/set_var) and [set_gamma()](https://elixir.bootlin.com/linux/latest/A/ident/set_gamma).
 
